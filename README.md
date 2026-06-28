@@ -1,6 +1,6 @@
 # Hi there, I'm 4Alamsyah 👋
 
-## Full Stack Developer Supervisor
+## Full Stack Developer
 
 I build scalable web applications and practical digital products across the full stack. I enjoy turning ideas into clean, reliable, and user-friendly solutions.
 
